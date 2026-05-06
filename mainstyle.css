@@ -1,0 +1,42 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.container{
+  max-width: 1140px;
+  margin: auto;
+
+}
+
+nav{
+    padding: 1rem;
+    background-color: #e95555;
+}
+
+.nav-con{
+    display: flex;
+    justify-content: space-between;
+}
+
+.Utility a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 3rem;
+}
+
+.menu{
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+.menu li{
+ margin: 0% 1rem;  
+}
+
+.menu li a{
+    color: #eeeeee;
+    text-decoration: none;
+}
